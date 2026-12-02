@@ -1,0 +1,127 @@
+sudo apt install nmap -y
+nmap --version
+nmap 127.0.0.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+specific port
+nmap -p 80 127.0.0.1
+nmap -p 80,443 127.0.0.1
+nmap -p 1-100 127.0.0.1
+nmap -p- 127.0.0.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+host disovery
+nmap -sn 127.0.0.1/24
+
+icmp host discovery
+nmap -PE 80, 443 -sn 127.0.0.1/24
+
+tcp synk host discoery
+nmap -PS 80,443 -sn 127.0.0.1
+
+
+tcp ack host discovery
+nmap -PA 80, 443 -sn 127.0.0.1
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+tcp syn scan (half handshake sync / sync-ack) -  sS
+tcp connect scan (3 way handshake) - sT
+service deticetion    -  sV
+os detectuon -  O
